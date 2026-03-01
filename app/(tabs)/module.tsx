@@ -48,6 +48,9 @@ export default function ExploreScreen() {
           <Button onPress={() => router.push('/test/1002')}>
             <Text>Open Test Page</Text>
           </Button>
+          <Button variant="outline" onPress={() => router.push('/fiatlist')}>
+            <Text>Open Fiatlist Demo</Text>
+          </Button>
         </View>
 
         <Accordion type="single" collapsible className="w-full max-w-lg" defaultValue="item-1">
