@@ -1,15 +1,30 @@
 {
   "expo": {
-    "name": "ups-app",
-    "slug": "ups-app",
+    "name": "oog-app",
+    "slug": "oog-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "upsapp",
+    "scheme": "oog",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "extra": {
+      "host": "",
+      "privyAppId": "cmm77fkb7015m0cjuz82pgt9e",
+      "privyClientId": "client-WY6WistxtRumLu8sWjw4vP1dyRFBfRy8MdBkET5mqTdfv",
+      "router": {},
+      "eas": {
+        "projectId": ""
+      }
+    },
     "ios": {
-      "supportsTablet": true
+      "buildNumber": "1",
+      "supportsTablet": true,
+      "bundleIdentifier": "org.expostack.app",
+      "associatedDomains": ["webcredentials:app.expostack.org"],
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -38,7 +53,9 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-secure-store",
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true,

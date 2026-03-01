@@ -1,0 +1,40 @@
+@import 'tailwindcss';
+@import 'uniwind';
+
+@layer theme {
+  :root {
+    @variant dark {
+      --color-primary: #fca733;
+      --color-primary-foreground: #000000;
+      --color-background: #000000;
+      --color-foreground: #ffffff;
+      --color-card: #000000;
+      --color-card-foreground: #ffffff;
+      --color-border: #1e1e1e;
+      --color-destructive: #ff4c65cc;
+      --color-muted: #1e1e1e;
+      --color-muted-foreground: #bbb;
+      --color-secondary: #1e1e1e;
+      --color-secondary-foreground: #ffffff;
+      --color-input: #1e1e1e;
+      --color-input-foreground: #bbb;
+    }
+
+    @variant light {
+      --color-primary: #fca733;
+      --color-primary-foreground: #000000;
+      --color-background: #ffffff;
+      --color-foreground: #000000;
+      --color-card: #ffffff;
+      --color-card-foreground: #000000;
+      --color-border: #e5e7eb;
+      --color-destructive: #ff4c65cc;
+      --color-muted: #9ca3af;
+      --color-muted-foreground: #000000;
+      --color-secondary: #9ca3af;
+      --color-secondary-foreground: #000000;
+      --color-input: #9ca3af;
+      --color-input-foreground: #000000;
+    }
+  }
+}
