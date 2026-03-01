@@ -23,6 +23,7 @@ import { Skeleton } from '@/components/ui/skeleton';
 import { Tabs, TabsTrigger, TabsList, TabsContent } from '@/components/ui/tabs';
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
 import { Tooltip, TooltipContent, TooltipTrigger } from '@/components/ui/tooltip';
+import { Fonts } from '@/constants/theme';
 
 const StyledImage = withUniwind(Image);
 
@@ -64,15 +65,29 @@ export default function HomeScreen() {
         <StyledImage
           source={require('@/assets/images/banana.png')}
           className={'absolute bottom-0 left-0'}
-          style={{ width: 400, height: 260 }}
+          style={{ width: 400, height: 300 }}
         />
       }
     >
       <View className={'px-4 rounded-2xl py-6 bg-background gap-4'}>
         <View className={'flex-row items-center gap-2'}>
-          <Text variant={'h1'}>Welcome! </Text>
+          <Text variant={'h1'} style={{ fontFamily: Fonts.rounded }}>
+            Welcome!{' '}
+          </Text>
           <HelloWave />
         </View>
+
+        <Button
+          onPress={() =>
+            modalRefs.custom.current?.present({
+              snapPoints: ['30%'],
+              title: 'Modal tooltip',
+              content: <Text>Modal tooltip content</Text>,
+            })
+          }
+        >
+          <Text>Modal Tooltip</Text>
+        </Button>
 
         <Tooltip>
           <TooltipTrigger asChild>

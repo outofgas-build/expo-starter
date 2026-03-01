@@ -3,7 +3,7 @@ import { StyleSheet, View } from 'react-native';
 import Animated, { interpolate, useAnimatedRef, useAnimatedStyle, useScrollOffset } from 'react-native-reanimated';
 import { useTheme } from '@/hooks/use-theme';
 
-const HEADER_HEIGHT = 250;
+const HEADER_HEIGHT = 300;
 
 type Props = PropsWithChildren<{
   headerImage: ReactElement;
